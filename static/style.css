@@ -1,0 +1,32 @@
+:root{--bg:#f5f6f8;--card:#fff;--ink:#17202e;--muted:#667085;--line:#e4e7ec;--brand:#0b5cad;--side:#0f1b2d;--ok:#067647;--warn:#b54708;--bad:#b42318}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;min-height:100vh}
+aside{width:220px;flex:none;background:var(--side);color:#cbd5e1;padding:18px 12px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.brand{font-weight:700;font-size:20px;color:#fff;padding:0 8px 18px}.brand small{display:block;font-size:11px;font-weight:400;color:#94a3b8}
+nav button{display:block;width:100%;text-align:left;background:none;border:0;color:inherit;padding:9px 10px;border-radius:7px;font:inherit;cursor:pointer}
+nav button.on,nav button:hover{background:#1d2e47;color:#fff}
+.status{margin-top:auto;font-size:12px;padding:8px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--bad)}.dot.ok{background:#32d583}
+main{flex:1;padding:24px 28px;min-width:0}h1{margin:0 0 4px;font-size:22px}h2{font-size:15px;margin:0 0 10px}p.sub{margin:0 0 18px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px;overflow-x:auto}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}.stat b{display:block;font-size:24px}.stat span{color:var(--muted);font-size:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-bottom:10px}
+label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+input,select,textarea{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);min-width:150px}
+textarea{width:100%;min-height:90px}select[multiple]{min-height:120px}
+button.btn{font:inherit;background:var(--brand);color:#fff;border:0;border-radius:7px;padding:8px 14px;cursor:pointer}
+button.btn.alt{background:#fff;color:var(--brand);border:1px solid var(--brand)}button.btn.small{padding:4px 9px;font-size:12px}button.btn:disabled{opacity:.45;cursor:default}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--muted);font-weight:600}
+tr.click{cursor:pointer}tr.click:hover{background:#f0f6fc}
+.tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;background:#eef2f6;white-space:nowrap}
+.tag.High-Potential,.tag.verified,.tag.approved,.tag.sent{background:#dcfae6;color:var(--ok)}
+.tag.Potential,.tag.domain_ok,.tag.draft,.tag.test_saved{background:#fef0c7;color:var(--warn)}
+.tag.invalid,.tag.failed,.tag.bounced{background:#fee4e2;color:var(--bad)}
+.tabs{display:flex;gap:6px;margin-bottom:14px}.tabs button.on{background:var(--brand);color:#fff}
+.job{background:#eff8ff;border:1px solid #b2ddff;padding:10px 14px;border-radius:8px;margin-bottom:14px}
+.drawer{position:fixed;top:0;right:0;width:min(680px,100%);height:100vh;overflow:auto;background:var(--bg);border-left:1px solid var(--line);box-shadow:-10px 0 30px #0002;padding:20px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;max-width:80%;z-index:5}
+.note{background:#fffaeb;border:1px solid #fedf89;border-radius:8px;padding:8px 12px;margin-bottom:12px}
+pre{white-space:pre-wrap;font:inherit;margin:0;overflow-wrap:anywhere}a{color:var(--brand)}
+@media(max-width:760px){body{display:block}aside{position:static;width:auto;height:auto}main{padding:14px}}
+.markets{min-width:0;border:1px solid var(--line);border-radius:8px;margin:0 0 12px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 28px}.markets legend{font-size:12px;color:var(--muted)}
+.region{display:flex;flex-wrap:wrap;gap:4px 14px;width:100%;align-items:center}label.chk{flex-direction:row;align-items:center;gap:5px;font-size:13px;color:var(--ink)}label.chk input{min-width:0}label.chk.head{font-weight:600;width:175px}
